@@ -1,1 +1,1 @@
-![](https://github.com/maxirosson/jdroid-java/raw/master/etc/docs/diagrams/class-diagram-exceptions.png)
+![](https://github.com/maxirosson/jdroid-java/raw/master/wiki/class-diagram-exceptions.png)
